@@ -46,18 +46,6 @@ Second-year Computer Science student at York University building backend systems
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
  
-## 💻 Featured Projects
- 
-### 🍽️ Restaurant Management System
-Full-stack application with Spring Boot backend and RESTful API architecture
-- **Tech Stack:** Java, Spring Boot, Spring Data JPA, PostgreSQL, Maven, JUnit
-- **Features:** Order management, inventory tracking, payment processing, analytics dashboard
-- **Architecture:** Hexagonal architecture with 6+ controllers, comprehensive unit testing
- 
-### 🎨 PixelCraft - Image Processing Library
-Object-oriented image processing application with algorithmic transformations
-- **Tech Stack:** Java, Algorithms, OOP principles
-- **Features:** 10+ algorithmic filters using design patterns and recursive algorithms
  
 ## 🔗 Connect With Me
  
