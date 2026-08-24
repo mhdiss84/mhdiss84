@@ -6,7 +6,7 @@ Second-year Computer Science student at York University building backend systems
  
 - 🏫 Currently pursuing a Bachelor of Applied Science (Honours) in Computer Science for Software Development at York University
 - 🌱 Learning machine learning concepts, CNNs, and data science
-- 📫 Reach me at: mhdis.ba84@gmail.com
+- 📫 Reach me at: mahdis.baradaran06@gmail.com
  
 ## 🛠️ Technical Skills
  
